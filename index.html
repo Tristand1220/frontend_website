@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tristan Daniel - UX/UI Designer and Researcher</title>
+    <title>Tristan Daniel - Embedded Systems Engineer/Firmware Developer</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="mediaqueries.css">
 </head>
@@ -42,7 +42,7 @@
         <div class="section_text">
             <p class="section_text_p1">Hello, I'm</p>
             <h1 class="title">Tristan Daniel</h1>
-            <p class="section_text_p2">UX/UI Designer and Developer</p>
+            <p class="section_text_p2">Embedded Systems Engineer/Firmware Developer</p>
             <div class="btn-container">
                 <button class="btn btn-color-2" onclick="window.open('./assets/TristanResume_CS.pdf')">View Resume</button>
                 <button class="btn btn-color-1" onclick="location.href='./#contact'">Contact Info</button>
@@ -95,9 +95,12 @@
                 <div class="info-cards">
                     <div class="info-card">
                         <h3>Education</h3>
+                        <p><strong>PhD of Computer Science</strong><br>
+                        Georgia Institute of Technology<br>
+                        <em>School of Interactive Computing</em>
+                        <em>Research Focus: Embedded systems and Interface Design for nontraditional users</em><br>
                         <p><strong>Masters of Computer Sciecne</strong><br>
                         Georgia Institute of Technology<br>
-                        <em>Expected 2026</em><br>
                         <em>Study abroad Shenzhen,China</em>
                         <p style="margin-top: 1rem;"><strong>Bachelors of Computer Science</strong><br>
                         Troy University</p>
@@ -105,7 +108,7 @@
                     </div>
                 </div>
                 <div class="text-container">
-                    <p>As a Computer Science master's student at Georgia Tech specializing in artificial intelligence, I combine technical expertise with user-centered design principles and AI developement to build intuitive, interactive systems. My research experience spans from machine learning projects through the NSF-funded lab projects program to UX research and software development initiatives during my abroad studies in Shenzhen, China. I am passionate about creating intuitive digital experiences that bridge the gap between users and technology as a ameans to promote social impact and welfare.
+                    <p>As a Computer Science PhD student at Georgia Tech specializing in embedded systems research, I combine technical expertise with user-centered design principles and firmware development to build intuitive, interactive systems. My research experience spans from machine learning projects through the NSF-funded lab projects program to UX research and software development initiatives during my abroad studies in Shenzhen, China. I am passionate about creating intuitive digital experiences that bridge the gap between users and technology as a means to promote social impact and welfare.
                     </p>
                     </div>
             </div>
@@ -116,7 +119,7 @@
         <div class="text-container">
             <h3 class="curious">If you were curious to know....</h3>
             <ul class="text-container-c">
-                <li>I've picked up a hobby in developing PCB and microcontroller firmware. Right now, I'm working on designing custom-built effect pedals for my guitar</li>
+                <li>I've picked up a hobby in developing PCB and microcontroller firmware. Right now, I'm working on designing custom-built effect pedals for my guitar!</li>
                 <li>I love thrifting, and you can catch me at your nearest vintage pop-up market</li>
                 <li>If I'm not coding or designing, I'm probably making music under my solo band: <a href="https://www.youtube.com/@mygirlfriendswedding"><em>my girlfriend's wedding</em></a></li>
             </ul> 
@@ -129,12 +132,45 @@
         <h1 class="title">Experience</h1>
         <div class="experience-timeline">
 
+            <!---Embedded Systems Researcher-->
+            <div class="timeline-item">
+                <div class ="timeline-header">
+                    <div>
+                        <h2 class="timeline-title">Embedded Systems Researcher</h2>
+                        <h3 class="timeline-company">Georgia Institute of Technology</h3>
+                        <div class="project-tags">
+                            <span class="tag">PCB Design</span>
+                            <span class="tag">Microcontroller Firmware</span>
+                            <span class="tag">Linux</span>
+                            <span class="tag">C++</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!---Lab Automation Technician-->
+            <div class="timeline-item">
+                <div class ="timeline-header">
+                    <div>
+                        <h2 class="timeline-title">Lab Automation Technician</h2>
+                        <h3 class="timeline-company">Georgia Institute of Technology</h3>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Web Scraping</span>
+                            <span class="tag">AI Implementation</span>
+                            <span class="tag">Community-Engaged Research</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            
             <!---Web Dev-->
             <div class="timeline-item">
                 <div class ="timeline-header">
                     <div>
                         <h2 class="timeline-title">Web Developer Assistant</h2>
-                        <h3 class="timeline-company">Georgia Institue of Technology</h3>
+                        <h3 class="timeline-company">Georgia Institute of Technology</h3>
                         <div class="project-tags">
                             <span class="tag">UX/UI Design</span>
                             <span class="tag">Web Development</span>
@@ -156,22 +192,6 @@
                             <span class="tag">Full Stack Development</span>
                             <span class="tag">React.js</span>
                             <span class="tag">Figma</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!---UX/UI Researcher-->
-            <div class="timeline-item">
-                <div class ="timeline-header">
-                    <div>
-                        <h2 class="timeline-title">UX/UI Researcher</h2>
-                        <h3 class="timeline-company">Georgia Tech-Shenzhen</h3>
-                        <div class="project-tags">
-                            <span class="tag">Quantitative analysis</span>
-                            <span class="tag">User Research</span>
-                            <span class="tag">Qualtitative analysis</span>
-                            <span class="tag">Wireframing/Protoyping</span>
                         </div>
                     </div>
                 </div>
@@ -201,6 +221,26 @@
         <h1 class="title">Projects</h1>
 
         <div class="projects-grid">
+            <!--Atlanta Food Network-->
+                <div class="project-card">
+                    <div class="project-image-container">
+                        <img src="./assets/kumu.png" alt="Kumu"/>
+                    </div>
+                    <div class="project-content">
+                        <h2 class="project-title">Atlanta Food Systems Map</h2>
+                        <p class="project-description"> Social network map that depicts 785 organizations and 1275 connections across Atlanta’s food system, intended to serve as a public resource. The map shows who is connected and how they are connected, as well as key activity and interest areas for each organization, allowing for thematic exploration of networks.</p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">AI-Implementation</span>
+                            <span class="tag">Community-Engaged Research</span>
+                        </div>
+                        <div class="project-buttons">
+                            <button class="project-btn secondary" onclick="location.href='https://foodfutures.research.gatech.edu/atlanta-food-systems-network-map/'">Visit Website</button>
+                        </div>
+                    </div>
+                </div>
+
+
             <!--BME Website-->
                 <div class="project-card">
                     <div class="project-image-container">
@@ -231,7 +271,7 @@
 
                         <div class="project-tags">  
                             <span class="tag">RaspberryPi</span>
-                            <span class="tag">Embeeded Systems Software Developement</span>
+                            <span class="tag">Embedded Systems Software Development</span>
                             <span class="tag">Linux</span>
                         </div>
                         <div class="project-buttons">
@@ -246,7 +286,7 @@
                         <img src="./assets/Screenshot 2025-04-16 144659.png" alt="practiLang"/>
                     </div>
                     <div class="project-content">
-                        <h2 class="project-title">practiLang - A practical approach to langauge learning throug web chatrooms</h2>
+                        <h2 class="project-title">practiLang - A practical approach to language learning through web chatrooms</h2>
                         <p class="project-description">A practical approach to language learning through interactive web chatrooms, enabling real-time conversation practice with native speakers. </p>
                         <div class="project-tags">
                             <span class="tag">UX/UI Design</span>
