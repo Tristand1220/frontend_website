@@ -35,95 +35,160 @@
             </div>
         </div>
     </nav>
-    <section id="profile">
-        <div class="section_pic container">
-            <img src="./assets/tdaniel60@gatech.edu-1cb124c2-modified.png" alt="Tristan Daniel profile picture" width="300" height="300">
-        </div>
-        <div class="section_text">
-            <p class="section_text_p1">Hello, I'm</p>
-            <h1 class="title">Tristan Daniel</h1>
-            <p class="section_text_p2">Embedded Systems Researcher/Firmware Developer</p>
-            <div class="btn-container">
-                <button class="btn btn-color-2" onclick="window.open('./assets/TristanResume_CS.pdf')">View Resume</button>
-                <button class="btn btn-color-1" onclick="location.href='./#contact'">Contact Info</button>
-            </div>
-            <div id="socials-container">
-                <img src="./assets/linkedin.png" alt="My LinkedIn profile" class="icon" onclick="location.href='https://www.linkedin.com/in/tristan-daniel-8b9b26253/'">
-                <img src="./assets/github.png" alt="My Github profile" class="icon" onclick="location.href='https://github.com/Tristand1220'">
+
+    <!-- Changed profile to "hero" -->
+    <section id="hero" class="hero">
+
+        <!-- Floating tool tiles: --r is the base tilt, data-depth is how far they drift with the mouse -->
+        <div class="tile tile-1" data-depth="18" style="--d: 0">
+            <div class="tile-inner" style="--r: -12deg">
+                <img src="./assets/KiCad_logo_square.svg" alt="KiCad">
             </div>
         </div>
+        <div class="tile tile-2" data-depth="-14" style="--d: 1">
+            <div class="tile-inner" style="--r: 10deg">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React">
+            </div>
+        </div>
+        <div class="tile tile-3" data-depth="-22" style="--d: 2">
+            <div class="tile-inner" style="--r: -8deg">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="Python">
+            </div>
+        </div>
+        <div class="tile tile-4" data-depth="16" style="--d: 3">
+            <div class="tile-inner" style="--r: 14deg">
+                <img src="./assets/cplusplus.svg" alt="Cpluplus">
+            </div>
+        </div>
+
+        <div class="hero-content">
+        <div class="hero-intro">
+            <img class="hero-pic reveal" style="--d: 0"
+                    src="./assets/tdaniel60@gatech.edu-1cb124c2-modified.png"
+                    alt="Tristan Daniel profile picture" width="200" height="200">
+
+            <div class="hero-intro-text">
+                <p class="section_text_p1">Hi! I'm</p>
+                <h1 class="hero-name" aria-label="Tristan Daniel">
+                    <span class="word" aria-hidden="true"><span style="--i: 0">Tristan</span></span>
+                    <span class="word" aria-hidden="true"><span style="--i: 1">Daniel</span></span>
+                </h1>
+            </div>
+        </div>
+
+            <p class="hero-lede reveal" style="--d: 2">
+                I combine embedded systems development with user-centered design to build intuitive and 
+                interactive systems.
+            </p>
+
+            <p class="hero-status reveal" style="--d: 3">Georgia Tech · Ph.D. Computer Science </p>
+        </div>
+
     </section>
+    <!--social media links-->
+    <div id="socials-container" class="reveal" style="--d: 4">
+            <a href="https://www.linkedin.com/in/tristan-daniel-8b9b26253/" aria-label="LinkedIn">
+                <img src="./assets/linkedin.png" alt="" class="icon">
+            </a>
+            <a href="https://github.com/Tristand1220" aria-label="GitHub">
+                <img src="./assets/github.png" alt="" class="icon">
+            </a>
+        </div>
+
     <!--Add news bar to display top skills-->
-    <section id="About">
-        <p class="section_text_p1">Get To Know More</p>
-        <h1 class="title">About Me</h1>
-        <div class="section-container">
-            <!---I want to add a slideshow of pictures here-->
+    <section id="about" class="about">
+        <div class="about-top">
+
+            <!-- Slideshow (left) — same slide/dot/arrow classes, so your existing JS keeps working -->
             <div class="section_pic-container1">
                 <div class="slideshow-wrapper">
                     <div class="slide active">
-                        <img src="./assets/IMG_8335.png" alt="Profile picture" class="about-pic" height="300px" width="450px">
+                        <img src="./assets/IMG_8335.png" alt="Tristan at ...">
                     </div>
                     <div class="slide">
-                        <img src="./assets/21eb6e3994e35aa225de61aaa5e880e6 (1).JPG" alt="Profile picture" class="about-pic">
+                        <img src="./assets/21eb6e3994e35aa225de61aaa5e880e6 (1).JPG" alt="">
                     </div>
                     <div class="slide">
-                        <img src="./assets/IMG_0296.JPG" alt="Profile picture" class="about-pic">
+                        <img src="./assets/IMG_0296.JPG" alt="">
                     </div>
                     <div class="slide">
-                        <img src="./assets/IMG_3826.PNG" alt="Profile picture" class="about-pic" height="300px" width="450px">
+                        <img src="./assets/IMG_3826.PNG" alt="">
                     </div>
                     <div class="slide">
-                        <img src="./assets/IMG_6256.JPG" alt="Profile picture" class="about-pic" height="300px" width="450px">
+                        <img src="./assets/IMG_6256.JPG" alt="">
                     </div>
 
-                    <!---Navigation Arrows-->
-                    <button class="slideshow-arrow arrow-left" onclick="changeSlide(-1)">
-                        <span>‹</span>
-                    </button>
-                    <button class="slideshow-arrow arrow-right" onclick="changeSlide(1)">
-                        <span>›</span>
-                    </button>
+                    <button class="slideshow-arrow arrow-left" onclick="changeSlide(-1)" aria-label="Previous photo"><span>‹</span></button>
+                    <button class="slideshow-arrow arrow-right" onclick="changeSlide(1)" aria-label="Next photo"><span>›</span></button>
 
-                    <!---Navigation Arrows-->
                     <div class="slideshow-dots">
                         <span class="dot active" onclick="goToSlide(0)"></span>
                         <span class="dot" onclick="goToSlide(1)"></span>
-                        <span class="dot " onclick="goToSlide(2)"></span>
-                        <span class="dot " onclick="goToSlide(3)"></span>
-                        <span class="dot " onclick="goToSlide(4)"></span>
+                        <span class="dot" onclick="goToSlide(2)"></span>
+                        <span class="dot" onclick="goToSlide(3)"></span>
+                        <span class="dot" onclick="goToSlide(4)"></span>
                     </div>
                 </div>
             </div>
-            <div class="about-details-container">
-                <div class="info-cards">
-                    <div class="info-card">
-                        <h3>Education</h3>
-                        <p><strong>PhD of Computer Science</strong><br>
-                        Georgia Institute of Technology<br>
-                        <em>School of Interactive Computing</em><br>
-                        <em>Research Focus: Embedded systems and Interface Design for nontraditional users</em><br>
-                        <p style="margin-top: 1rem;"><strong>Masters of Computer Sciecne</strong><br>
-                        Georgia Institute of Technology<br>
-                        <em>Study abroad Shenzhen,China</em>
-                        <p style="margin-top: 1rem;"><strong>Bachelors of Computer Science</strong><br>
-                        Troy University</p>
-                        <p>GABBR LSAMP Program • Machine Learning Research</p>
+
+            <!-- Blurb (right of carousel)  -->
+            <div class="about-text">
+                <h2>About Me</h2>
+                <p>
+                    I'm a Ph.D. student at Georgia Tech working on embedded systems and
+                    interface design research for nontraditional users. I'm a memeber
+                    of the GT Animal Lab, where we develop technology and design 
+                    methods with animals as our intentended users.
+                </p>
+            </div>
+        </div>
+
+        <!-- Education cards -->
+        <h1 class="title">Education</h1>
+        <div class="edu-cards">
+
+            <!-- Gtech -->
+            <div class="edu-card">
+                <h3>Georgia Institute of Technology</h3>
+                <div class="edu-entry">
+                    <div class="edu-logo">
+                        <img src="./assets/georgia-tech-buzz-logo.png" alt="Georgia Tech logo">
+                    </div>
+                    <div class="edu-info">
+                        <!-- pHd -->
+                        <p class="edu-degree">Ph.D. in Computer Science</p>
+                        <p class="edu-detail">School of Interactive Computing</p>
+                        <p class="edu-detail">Research focus: Embedded systems and interface design for nontraditional users</p>
+                        <!-- Masters -->
+                        <p class="edu-degree">M.Sc. in Computer Science</p>
+                        <p class="edu-detail">Study abroad in Shenzhen, China</p>
+
                     </div>
                 </div>
-                <div class="text-container">
-                    <p>As a Computer Science PhD student at Georgia Tech specializing in embedded systems research, I combine technical expertise with user-centered design principles and firmware development to build intuitive, interactive systems. My research experience spans from machine learning projects through the NSF-funded lab projects program to UX research and software development initiatives during my abroad studies in Shenzhen, China. I am passionate about creating intuitive digital experiences that bridge the gap between users and technology as a means to promote social impact and welfare.
-                    </p>
+            </div>
+
+            <!-- Troy U -->
+            <div class="edu-card">
+                <h3>Troy University</h3>
+                <div class="edu-entry">
+                    <div class="edu-logo">
+                        <img src="./assets/Troy_Trojans_logo.svg.webp" alt="Troy University logo">
                     </div>
+                    <div class="edu-info">
+                        <p class="edu-degree">B.S. in Computer Science</p>
+                        <p class="edu-detail">GABBR LSAMP Program</p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
-
+    
+    <!---Fun Section-->
     <section class="curious-section">
         <div class="text-container">
             <h3 class="curious">If you were curious to know....</h3>
             <ul class="text-container-c">
-                <li>I've picked up a hobby in developing PCB and microcontroller firmware. Right now, I'm working on designing custom-built effect pedals for my guitar!</li>
+                <li>I've picked up a hobby in designing effect pedals for my guitar! Follow the journney here: <a href="https://github.com/Tristand1220/Kat-Skratch.v2"><em>Kat Skracth</em></a></li>
                 <li>I love thrifting, and you can catch me at your nearest vintage pop-up market</li>
                 <li>If I'm not coding or designing, I'm probably making music under my solo band: <a href="https://www.youtube.com/@mygirlfriendswedding"><em>my girlfriend's wedding</em></a></li>
             </ul> 
