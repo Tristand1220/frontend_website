@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experience · Tristan Daniel</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mediaqueries.css">
+</head>
+<body>
+    <nav class="site-nav" aria-label="Main">
+        <a href="index.html" class="logo">Tristan Daniel</a>
+ 
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+ 
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">About</a></li>
+            <li><a href="experience.html" aria-current="page">Experience</a></li>
+            <li><a href="research.html" >Research</a></li>
+        </ul>
+    </nav>
+ 
+    <main>
+        <!---Experience section header-->
+        <section id="experience" class="experience">
+            <p class="section_text_p1">Professional</p>
+            <h1 class="title">Experience</h1>
+
+            <div class="exp-card">
+
+                <!-- Company with several roles (LinkedIn groups these under one logo) -->
+                <article class="exp-item">
+                    <div class="exp-logo">
+                        <img src="./assets/georgia-tech-buzz-logo.png" alt="Georgia Tech logo">
+                    </div>
+                    <div class="exp-body">
+                        <h2 class="exp-heading">Georgia Institute of Technology</h2>
+
+                        <ol class="exp-roles">
+                            <li class="exp-role">
+                                <h3 class="exp-title">Lab Automation Technician</h3>
+                                <p class="exp-meta">May 2026 – Present</p>
+                                <div class="project-tags">
+                                    <span class="tag">Python</span>
+                                    <span class="tag">Web Scraping</span>
+                                    <span class="tag">AI Implementation</span>
+                                    <span class="tag">Community-Engaged Research</span>
+                                </div>
+                            </li>
+
+                            <li class="exp-role">
+                                <h3 class="exp-title">Embedded Systems Researcher</h3>
+                                <p class="exp-meta">Dec 2025 – Present</p>
+                                <div class="project-tags">
+                                    <span class="tag">PCB Design</span>
+                                    <span class="tag">Microcontroller Firmware</span>
+                                    <span class="tag">Linux</span>
+                                    <span class="tag">C++</span>
+                                </div>
+                            </li>
+                            <li class="exp-role">
+                                <h3 class="exp-title">Assistant Web Developer</h3>
+                                <p class="exp-meta">Aug 2025 – Aug 2026</p>
+                                <div class="project-tags">
+                                    <span class="tag">UX/UI Design</span>
+                                    <span class="tag">Web Development</span>
+                                    <span class="tag">Drupal</span>
+                                    <span class="tag">WordPress</span>
+                                </div>
+                            </li>
+                        </ol>
+                    </div>
+                </article>
+
+                <!-- Single-role company: title first, company underneath -->
+                <article class="exp-item">
+                    <div class="exp-logo">
+                        <img src="./assets/qlik.svg" alt="Qlik logo">
+                    </div>
+                    <div class="exp-body">
+                        <h2 class="exp-heading">UX/UI Intern</h2>
+                        <p class="exp-company">Qlik</p>
+                        <p class="exp-meta">Jun 2025 – Aug 2025</p>
+                        <div class="project-tags">
+                            <span class="tag">User Interviews</span>
+                            <span class="tag">Full Stack Development</span>
+                            <span class="tag">React.js</span>
+                            <span class="tag">Figma</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="exp-item">
+                    <div class="exp-logo">
+                        <img src="./assets/university-arizona.svg" alt="University of Arizona logo">
+                    </div>
+                    <div class="exp-body">
+                        <h2 class="exp-heading">Undergraduate Machine Learning Researcher</h2>
+                        <p class="exp-company">University of Arizona</p>
+                        <p class="exp-meta">Jun 2023 – Aug 2023</p>
+                        <div class="project-tags">
+                            <span class="tag">PyTorch</span>
+                            <span class="tag">Neural Network Research</span>
+                            <span class="tag">Algorithm Optimization</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!---Projects--->
+        <section id="projects" class="projects">
+            <p class="section_text_p1">Academic &amp; DIY</p>
+            <h1 class="title">Projects</h1>
+
+            <div class="projects-list">
+                <!---BME--->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="./assets/iris.png" alt="Screenshot of the Georgia Tech Biomedical Engineering website">
+                    </div>
+                    <div class="project-content">
+                        <h2 class="project-title">IRIS</h2>
+                        <p class="project-description">A low signature AR device that incorporates low cost sensors and materials 
+                            to demonstrate the feasibility of accessible & affordable AR technology for safety-critical environments.</p>
+                        <div class="project-tags">
+                            <span class="tag">C++</span>
+                            <span class="tag">UART/SPI</span>
+                            <span class="tag">ESP32</span>
+                        </div>
+                        <div class="project-links">
+                            <a class="project-link" href="https://canva.link/k59kdap27z3ph4v" target="_blank" rel="noopener">Presentation</a>
+                            <a class="project-link" href="./assets/Ubicomp_final_report.pdf" target="_blank" rel="noopener">Article</a>
+                        </div>
+                    </div>
+                </article>
+
+
+                <!---BME--->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="./assets/bme_screenshot.png" alt="Screenshot of the Georgia Tech Biomedical Engineering website">
+                    </div>
+                    <div class="project-content">
+                        <h2 class="project-title">Georgia Tech Department of Biomedical Engineering Website</h2>
+                        <p class="project-description">Content management, web design, and configuration updates for Georgia Tech's Biomedical Engineering Department website.</p>
+                        <div class="project-tags">
+                            <span class="tag">Drupal</span>
+                            <span class="tag">Frontend Development</span>
+                            <span class="tag">Ubuntu Linux</span>
+                        </div>
+                        <div class="project-links">
+                            <a class="project-link" href="https://bme.gatech.edu/" target="_blank" rel="noopener">Visit website</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!---Sociotechnial Determinants--->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="./assets/Recommendation given.png" alt="Chatbot recommending identity-based mental health resources">
+                    </div>
+                    <div class="project-content">
+                        <h2 class="project-title">Identity-based mental resources chatbot for underrepresented students</h2>
+                        <p class="project-description">Designing digital health interventions to address the need for identity-based mental health treatments for marginalized student populations.</p>
+                        <div class="project-tags">
+                            <span class="tag">UX Design</span>
+                            <span class="tag">HCI Research</span>
+                            <span class="tag">Figma Prototyping</span>
+                        </div>
+                        <div class="project-links">
+                            <a class="project-link" href="./assets/Final Project_Paper.pdf" target="_blank" rel="noopener">Article</a>
+                            <a class="project-link" href="https://www.figma.com/proto/Ra9zBek0WE3vbDS84nvrxU/SDH-Prototype?page-id=2%3A2&node-id=15-815&p=f&viewport=-988%2C640%2C0.11&t=nUhrFeF0cbc5SAUg-1&scaling=contain&content-scaling=fixed&starting-point-node-id=15%3A815" target="_blank" rel="noopener">Prototype</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!---practiLang--->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="./assets/Screenshot 2025-04-16 144659.png" alt="practiLang chatroom interface">
+                    </div>
+                    <div class="project-content">
+                        <h2 class="project-title">practiLang</h2>
+                        <p class="project-description">A practical approach to language learning through interactive web chatrooms, enabling real-time conversation practice with native speakers.</p>
+                        <div class="project-tags">
+                            <span class="tag">UX/UI Design</span>
+                            <span class="tag">Web Development</span>
+                            <span class="tag">React.js</span>
+                        </div>
+                        <div class="project-links">
+                            <a class="project-link" href="https://www.figma.com/deck/7lxvQi2T8DLIoCaYyk2sEH/CS-6460-Presentation_practiLang?node-id=4002-138&t=aAE1G8IsrOJbVeXq-1" target="_blank" rel="noopener">Presentation</a>
+                            <a class="project-link" href="https://github.com/Tristand1220/practiLang" target="_blank" rel="noopener">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!---I, not robot--->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="./assets/Rolling2 (2).png" alt="Redesigned CAPTCHA concept" height="200" width="200">
+                    </div>
+                    <div class="project-content">
+                        <h2 class="project-title">I, not Robot: A Human-Centered Redesign of CAPTCHA</h2>
+                        <p class="project-description">A human-centered redesign of traditional CAPTCHA systems, improving accessibility and user experience while maintaining security.</p>
+                        <div class="project-tags">
+                            <span class="tag">UX Design</span>
+                            <span class="tag">HCI Research</span>
+                            <span class="tag">Figma Prototyping</span>
+                        </div>
+                        <div class="project-links">
+                            <a class="project-link" href="./assets/Individual_Project_HCI (3).pdf" target="_blank" rel="noopener">Article</a>
+                            <a class="project-link" href="https://youtu.be/HgaNb2VQ9uM" target="_blank" rel="noopener">Video</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+ 
+    <script src="script.js"></script>
+</body>
+</html>
