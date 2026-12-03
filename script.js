@@ -96,3 +96,40 @@ window.changeSlide = changeSlide;
 window.goToSlide = goToSlide;
 
 });
+
+// HERO — add to the bottom of script.js
+
+(function () {
+    const hero = document.getElementById('hero');
+    if (!hero) return;
+
+    // 1. Start the intro once fonts are ready (so the name doesn't reflow mid-animation),
+    //    with a timeout as a safety net
+    const start = () => document.documentElement.classList.add('is-loaded');
+    if (document.fonts && document.fonts.ready) {
+        Promise.race([document.fonts.ready, new Promise((r) => setTimeout(r, 800))]).then(start);
+    } else {
+        start();
+    }
+
+    // 2. Tiles drift slightly with the mouse (skipped on touch devices and for reduced motion)
+    const canHover = window.matchMedia('(hover: hover)').matches;
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!canHover || reduceMotion) return;
+
+    const tiles = hero.querySelectorAll('.tile');
+
+    hero.addEventListener('mousemove', (e) => {
+        const rect = hero.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;  // -0.5 to 0.5
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        tiles.forEach((tile) => {
+            const depth = Number(tile.dataset.depth) || 0;
+            tile.style.transform = `translate(${x * depth}px, ${y * depth}px)`;
+        });
+    });
+
+    hero.addEventListener('mouseleave', () => {
+        tiles.forEach((tile) => (tile.style.transform = ''));
+    });
+})();

@@ -8,393 +8,211 @@
     <link rel="stylesheet" href="mediaqueries.css">
 </head>
 <body>
-    <nav id="desktop-nav">
-        <div class="logo">Tristan Daniel</div>
-        <div>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contacts">Contacts</a></li>
-            </ul>
-        </div>
+    <!-- Navigation -->
+     <nav class="site-nav" aria-label="Main">
+        <a href="index.html" class="logo">Home</a>
+
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html" aria-current="page">About</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="research.html">Research</a></li>
+        </ul>
     </nav>
-    <nav id="hamburger-nav">
-        <div class="logo">Tristan Daniel</div>
-        <div class="hamburger-menu">
-            <div class="hamburger-icon" onclick="toggleMenu()">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-            <div class="menu-links">
-                <li><a href="#about" onclick="toggleMenu()">About</a></li>
-                <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
-                <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-                <li><a href="#contacts" onclick="toggleMenu()">Contacts</a></li>
+
+    <!-- Changed profile to "hero" -->
+    <section id="hero" class="hero">
+
+        <!-- Floating tool tiles: --r is the base tilt, data-depth is how far they drift with the mouse -->
+        <div class="tile tile-1" data-depth="18" style="--d: 0">
+            <div class="tile-inner" style="--r: -12deg">
+                <img src="./assets/raspberrypi-original.svg" alt="Raspberry Pi">
             </div>
         </div>
-    </nav>
-    <section id="profile">
-        <div class="section_pic container">
-            <img src="./assets/tdaniel60@gatech.edu-1cb124c2-modified.png" alt="Tristan Daniel profile picture" width="300" height="300">
-        </div>
-        <div class="section_text">
-            <p class="section_text_p1">Hello, I'm</p>
-            <h1 class="title">Tristan Daniel</h1>
-            <p class="section_text_p2">Embedded Systems Researcher/Firmware Developer</p>
-            <div class="btn-container">
-                <button class="btn btn-color-2" onclick="window.open('./assets/TristanResume_CS.pdf')">View Resume</button>
-                <button class="btn btn-color-1" onclick="location.href='./#contact'">Contact Info</button>
-            </div>
-            <div id="socials-container">
-                <img src="./assets/linkedin.png" alt="My LinkedIn profile" class="icon" onclick="location.href='https://www.linkedin.com/in/tristan-daniel-8b9b26253/'">
-                <img src="./assets/github.png" alt="My Github profile" class="icon" onclick="location.href='https://github.com/Tristand1220'">
+        <div class="tile tile-2" data-depth="-14" style="--d: 1">
+            <div class="tile-inner" style="--r: 10deg">
+                <img src="./assets/react-original.svg" alt="React">
             </div>
         </div>
+        <div class="tile tile-3" data-depth="-22" style="--d: 2">
+            <div class="tile-inner" style="--r: -8deg">
+                <img src="./assets/python-original.svg" alt="Python">
+            </div>
+        </div>
+        <div class="tile tile-4" data-depth="16" style="--d: 3">
+            <div class="tile-inner" style="--r: 14deg">
+                <img src="./assets/cplusplus.svg" alt="Cplusplus">
+            </div>
+        </div>
+
+        <div class="hero-content">
+        <div class="hero-intro">
+            <img class="hero-pic reveal" style="--d: 0"
+                    src="./assets/tdaniel60@gatech.edu-1cb124c2-modified.png"
+                    alt="Tristan Daniel profile picture" width="200" height="200">
+
+            <div class="hero-intro-text">
+                <p class="section_text_p1">Hi! I'm</p>
+                <h1 class="hero-name" aria-label="Tristan Daniel">
+                    <span class="word" aria-hidden="true"><span style="--i: 0">Tristan</span></span>
+                    <span class="word" aria-hidden="true"><span style="--i: 1">Daniel</span></span>
+                </h1>
+            </div>
+        </div>
+
+            <p class="hero-lede reveal" style="--d: 2">
+                Embedded Systems Researcher/Firmware Developer
+            </p>
+
+            <p class="hero-status reveal" style="--d: 3">Georgia Tech · Ph.D. Computer Science </p>
+        </div>
+
     </section>
+
+    <!--social media icons-->
+    <div id="socials-container" class="reveal" style="--d: 4">
+            <a href="https://www.linkedin.com/in/tristan-daniel-8b9b26253/" aria-label="LinkedIn">
+                <img src="./assets/linkedin.png" alt="" class="icon">
+            </a>
+            <a href="https://github.com/Tristand1220" aria-label="GitHub">
+                <img src="./assets/github.png" alt="" class="icon">
+            </a>
+    </div>
+
     <!--Add news bar to display top skills-->
-    <section id="About">
-        <p class="section_text_p1">Get To Know More</p>
-        <h1 class="title">About Me</h1>
-        <div class="section-container">
-            <!---I want to add a slideshow of pictures here-->
+    <section id="about" class="about">
+        <div class="about-top">
+
+            <!-- Slideshow (left) — same slide/dot/arrow classes, so your existing JS keeps working -->
             <div class="section_pic-container1">
                 <div class="slideshow-wrapper">
                     <div class="slide active">
-                        <img src="./assets/IMG_8335.png" alt="Profile picture" class="about-pic" height="300px" width="450px">
+                        <img src="./assets/IMG_8335.png" alt="Tristan at ...">
                     </div>
                     <div class="slide">
-                        <img src="./assets/21eb6e3994e35aa225de61aaa5e880e6 (1).JPG" alt="Profile picture" class="about-pic">
+                        <img src="./assets/21eb6e3994e35aa225de61aaa5e880e6 (1).JPG" alt="">
                     </div>
                     <div class="slide">
-                        <img src="./assets/IMG_0296.JPG" alt="Profile picture" class="about-pic">
+                        <img src="./assets/IMG_0296.JPG" alt="">
                     </div>
                     <div class="slide">
-                        <img src="./assets/IMG_3826.PNG" alt="Profile picture" class="about-pic" height="300px" width="450px">
+                        <img src="./assets/IMG_3826.PNG" alt="">
                     </div>
                     <div class="slide">
-                        <img src="./assets/IMG_6256.JPG" alt="Profile picture" class="about-pic" height="300px" width="450px">
+                        <img src="./assets/IMG_6256.JPG" alt="">
                     </div>
 
-                    <!---Navigation Arrows-->
-                    <button class="slideshow-arrow arrow-left" onclick="changeSlide(-1)">
-                        <span>‹</span>
-                    </button>
-                    <button class="slideshow-arrow arrow-right" onclick="changeSlide(1)">
-                        <span>›</span>
-                    </button>
+                    <button class="slideshow-arrow arrow-left" onclick="changeSlide(-1)" aria-label="Previous photo"><span>‹</span></button>
+                    <button class="slideshow-arrow arrow-right" onclick="changeSlide(1)" aria-label="Next photo"><span>›</span></button>
 
-                    <!---Navigation Arrows-->
                     <div class="slideshow-dots">
                         <span class="dot active" onclick="goToSlide(0)"></span>
                         <span class="dot" onclick="goToSlide(1)"></span>
-                        <span class="dot " onclick="goToSlide(2)"></span>
-                        <span class="dot " onclick="goToSlide(3)"></span>
-                        <span class="dot " onclick="goToSlide(4)"></span>
+                        <span class="dot" onclick="goToSlide(2)"></span>
+                        <span class="dot" onclick="goToSlide(3)"></span>
+                        <span class="dot" onclick="goToSlide(4)"></span>
                     </div>
                 </div>
             </div>
-            <div class="about-details-container">
-                <div class="info-cards">
-                    <div class="info-card">
-                        <h3>Education</h3>
-                        <p><strong>PhD of Computer Science</strong><br>
-                        Georgia Institute of Technology<br>
-                        <em>School of Interactive Computing</em><br>
-                        <em>Research Focus: Embedded systems and Interface Design for nontraditional users</em><br>
-                        <p style="margin-top: 1rem;"><strong>Masters of Computer Sciecne</strong><br>
-                        Georgia Institute of Technology<br>
-                        <em>Study abroad Shenzhen,China</em>
-                        <p style="margin-top: 1rem;"><strong>Bachelors of Computer Science</strong><br>
-                        Troy University</p>
-                        <p>GABBR LSAMP Program • Machine Learning Research</p>
+
+            <!-- Blurb (right of carousel)  -->
+            <div class="about-text">
+                <h2>About Me</h2>
+                <p>
+                    I'm a Ph.D. student at Georgia Tech working on embedded systems and
+                    interface design research for nontraditional users. I'm a memeber
+                    of the GT Animal Lab, where we develop technology and design 
+                    methods with animals as our intentended users.
+                </p>
+            </div>
+        </div>
+
+        <!-- Education cards -->
+        <h1 class="edu-title">Education</h1>
+        <div class="edu-cards">
+
+            <!-- Gtech -->
+            <div class="edu-card">
+                <h3>Georgia Institute of Technology</h3>
+                <div class="edu-entry">
+                    <div class="edu-logo">
+                        <img src="./assets/georgia-tech-buzz-logo.png" alt="Georgia Tech logo">
+                    </div>
+                    <div class="edu-info">
+                        <!-- pHd -->
+                        <p class="edu-degree">Ph.D. in Computer Science</p>
+                        <p class="edu-detail">School of Interactive Computing</p>
+                        <p class="edu-detail">Research focus: Embedded systems and interface design for nontraditional users</p>
+                        <!-- Masters -->
+                        <p class="edu-degree">M.S in Computer Science</p>
+                        <p class="edu-detail">Study abroad in Shenzhen, China</p>
+
                     </div>
                 </div>
-                <div class="text-container">
-                    <p>As a Computer Science PhD student at Georgia Tech specializing in embedded systems research, I combine technical expertise with user-centered design principles and firmware development to build intuitive, interactive systems. My research experience spans from machine learning projects through the NSF-funded lab projects program to UX research and software development initiatives during my abroad studies in Shenzhen, China. I am passionate about creating intuitive digital experiences that bridge the gap between users and technology as a means to promote social impact and welfare.
-                    </p>
+            </div>
+
+            <!-- Troy U -->
+            <div class="edu-card">
+                <h3>Troy University</h3>
+                <div class="edu-entry">
+                    <div class="edu-logo">
+                        <img src="./assets/Troy_Trojans_logo.svg.webp" alt="Troy University logo">
                     </div>
+                    <div class="edu-info">
+                        <p class="edu-degree">B.S. in Computer Science</p>
+                        <p class="edu-detail">GABBR LSAMP Program</p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
-
+    
+    <!---Fun Section-->
     <section class="curious-section">
         <div class="text-container">
-            <h3 class="curious">If you were curious to know....</h3>
+            <h3 class="curious">If you were curious....</h3>
             <ul class="text-container-c">
-                <li>I've picked up a hobby in developing PCB and microcontroller firmware. Right now, I'm working on designing custom-built effect pedals for my guitar!</li>
+                <li>I've picked up a hobby in designing effect pedals for my guitar! Follow the journney here: <a href="https://github.com/Tristand1220/Kat-Skratch.v2"><em>Kat Skracth</em></a></li>
                 <li>I love thrifting, and you can catch me at your nearest vintage pop-up market</li>
                 <li>If I'm not coding or designing, I'm probably making music under my solo band: <a href="https://www.youtube.com/@mygirlfriendswedding"><em>my girlfriend's wedding</em></a></li>
             </ul> 
         </div>
     </section>
 
-    <!---Experience section header-->
-    <section id="experience">
-        <p class="section_text_p1">Professional</p>
-        <h1 class="title">Experience</h1>
-        <div class="experience-timeline">
 
-            <!---Embedded Systems Researcher-->
-            <div class="timeline-item">
-                <div class ="timeline-header">
-                    <div>
-                        <h2 class="timeline-title">Embedded Systems Researcher</h2>
-                        <h3 class="timeline-company">Georgia Institute of Technology</h3>
-                        <div class="project-tags">
-                            <span class="tag">PCB Design</span>
-                            <span class="tag">Microcontroller Firmware</span>
-                            <span class="tag">Linux</span>
-                            <span class="tag">C++</span>
-                        </div>
-                    </div>
+    <!---Footer-->
+    <footer class="site-footer">
+        <div class="footer-inner">
+
+            <div class="footer-intro">
+                <a href="index.html" class="footer-logo">Tristan Daniel</a>
+                <p class="footer-note">
+                    Let's Connect!<br>
+                    Feel free to reach out for collaborations, opportunities, or just to chat about research!
+                </p>
+                <div class="footer-buttons">
+                    <a class="footer-btn" href="mailto:tdaniel60@gatech.edu">Email</a>
+                    <a class="footer-btn" href="https://www.linkedin.com/in/tristan-daniel-8b9b26253/" target="_blank" rel="noopener">LinkedIn</a>
                 </div>
             </div>
 
-            <!---Lab Automation Technician-->
-            <div class="timeline-item">
-                <div class ="timeline-header">
-                    <div>
-                        <h2 class="timeline-title">Lab Automation Technician</h2>
-                        <h3 class="timeline-company">Georgia Institute of Technology</h3>
-                        <div class="project-tags">
-                            <span class="tag">Python</span>
-                            <span class="tag">Web Scraping</span>
-                            <span class="tag">AI Implementation</span>
-                            <span class="tag">Community-Engaged Research</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            
-            <!---Web Dev-->
-            <div class="timeline-item">
-                <div class ="timeline-header">
-                    <div>
-                        <h2 class="timeline-title">Web Developer Assistant</h2>
-                        <h3 class="timeline-company">Georgia Institute of Technology</h3>
-                        <div class="project-tags">
-                            <span class="tag">UX/UI Design</span>
-                            <span class="tag">Web Development</span>
-                            <span class="tag">Drupal</span>
-                            <span class="tag">WordPress</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!---UX/UI Design Intern-->
-            <div class="timeline-item">
-                <div class ="timeline-header">
-                    <div>
-                        <h2 class="timeline-title">UX/UI Intern</h2>
-                        <h3 class="timeline-company">Qlik</h3>
-                        <div class="project-tags">
-                            <span class="tag">User Interviews</span>
-                            <span class="tag">Full Stack Development</span>
-                            <span class="tag">React.js</span>
-                            <span class="tag">Figma</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!---Undergraduate Researcher-->
-            <div class="timeline-item">
-                <div class ="timeline-header">
-                    <div>
-                        <h2 class="timeline-title">Undergraduate Machine Learning Researcher</h2>
-                        <h3 class="timeline-company">Univeristy of Arizona</h3>
-                        <div class="project-tags">
-                            <span class="tag">Pytorch</span>
-                            <span class="tag">Neural Network Research</span>
-                            <span class="tag">Algorthim Optimization</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    
-    <section id="projects">
-        <p class="section_text_p1">Browse My Recent</p>
-        <h1 class="title">Projects</h1>
-
-        <div class="projects-grid">
-            <!--Atlanta Food Network-->
-                <div class="project-card">
-                    <div class="project-image-container">
-                        <img src="./assets/kumu.png" alt="Kumu"/>
-                    </div>
-                    <div class="project-content">
-                        <h2 class="project-title">Atlanta Food Systems Map</h2>
-                        <p class="project-description"> Social network map that depicts 785 organizations and 1275 connections across Atlanta’s food system, intended to serve as a public resource. The map shows who is connected and how they are connected, as well as key activity and interest areas for each organization, allowing for thematic exploration of networks.</p>
-                        <div class="project-tags">
-                            <span class="tag">Python</span>
-                            <span class="tag">AI-Implementation</span>
-                            <span class="tag">Community-Engaged Research</span>
-                        </div>
-                        <div class="project-buttons">
-                            <button class="project-btn secondary" onclick="location.href='https://foodfutures.research.gatech.edu/atlanta-food-systems-network-map/'">Visit Website</button>
-                        </div>
-                    </div>
-                </div>
-
-
-            <!--BME Website-->
-                <div class="project-card">
-                    <div class="project-image-container">
-                        <img src="./assets/bme_screenshot.png" alt="BME Website"/>
-                    </div>
-                    <div class="project-content">
-                        <h2 class="project-title">Georgia Tech Department of Biomedical Engineering Website</h2>
-                        <p class="project-description">Content management, web design, and configuration updates for Georgia Tech's Biomedical Engineering Department website.</p>
-                        <div class="project-tags">
-                            <span class="tag">Drupal</span>
-                            <span class="tag">Frontend Development</span>
-                            <span class="tag">Ubuntu Linux</span>
-                        </div>
-                        <div class="project-buttons">
-                            <button class="project-btn secondary" onclick="location.href='https://bme.gatech.edu/'">Visit Website</button>
-                        </div>
-                    </div>
-                </div>
-
-            <!--Ewve Got Nerve-->
-                <div class="project-card">
-                    <div class="project-image-container">
-                        <img src="./assets/EweveGotNerve.png" alt="Sheep"/>
-                    </div>
-                    <div class="project-content">
-                        <h2 class="project-title">Ewe’ve Got Nerve: Electronic Headwear System for Sheep Group Behavior Dynamics.</h2>
-                        <p class="project-description">Ongoing Animal centered computing project centered on measuring individual sheep herding temperament by combining RaspberryPi microcontrollers and external sensors (IMUs and cameras) to create a wearable headpiece for sheep.</p>
-
-                        <div class="project-tags">  
-                            <span class="tag">RaspberryPi</span>
-                            <span class="tag">Embedded Systems Software Development</span>
-                            <span class="tag">Linux</span>
-                        </div>
-                        <div class="project-buttons">
-                            <button class="project-btn secondary" onclick="location.href='https://docs.google.com/presentation/d/1IHBitBC4gZdkELg9vJVXKdpVx6a5G0uDLk4thuDsa0Y/edit?usp=sharing'">View Presentation</button>
-                        </div>
-                    </div>
-                </div>
-            
-            <!--practiLang Project-->
-                <div class="project-card">
-                    <div class="project-image-container">
-                        <img src="./assets/Screenshot 2025-04-16 144659.png" alt="practiLang"/>
-                    </div>
-                    <div class="project-content">
-                        <h2 class="project-title">practiLang - A practical approach to language learning through web chatrooms</h2>
-                        <p class="project-description">A practical approach to language learning through interactive web chatrooms, enabling real-time conversation practice with native speakers. </p>
-                        <div class="project-tags">
-                            <span class="tag">UX/UI Design</span>
-                            <span class="tag">Web Development</span>
-                            <span class="tag">React</span>
-                        </div>
-                        <div class="project-buttons">
-                            <button class="project-btn primary"  onclick="window.open('https://www.figma.com/deck/7lxvQi2T8DLIoCaYyk2sEH/CS-6460-Presentation_practiLang?node-id=4002-138&t=aAE1G8IsrOJbVeXq-1')">Open Presenatation</button>
-                            <button class="project-btn secondary" onclick="location.href='https://github.com/Tristand1220/practiLang'">GitHub</button>
-                        </div>
-                    </div>
-                </div>
-
-                <!--CAPTCHA Project-->
-                <div class="project-card">
-                    <div class="project-image-container">
-                        <img src="./assets/Rolling2 (2).png" alt="Captcha"/>
-                    </div>
-                    <div class="project-content">
-                        <h2 class="project-title">I, not Robot: A Human-Centered Redesign of CAPTCHA</h2>
-                        <p class="project-description">A human-centered redesign of traditional CAPTCHA systems, improving accessibility and user experience while maintaining security.</p>
-                        <div class="project-tags">
-                            <span class="tag">UX Design</span>
-                            <span class="tag">HCI Research</span>
-                            <span class="tag">Figma Prototyping</span>
-                        </div>
-                        <div class="project-buttons">
-                            <button class="project-btn primary"  onclick="window.open('./assets/Individual_Project_HCI (3).pdf')">Open Article</Article></button>
-                            <button class="project-btn secondary" onclick="location.href='https://youtu.be/HgaNb2VQ9uM'">Watch Video</button>
-                        </div>
-                    </div>
-                </div>
-
-                <!--SocioTechnical Project-->
-                <div class="project-card">
-                    <div class="project-image-container">
-                        <img src="./assets/Recommendation given.png" alt="SDH"/>
-                    </div>
-                    <div class="project-content">
-                        <h2 class="project-title">Identity-based mental resources chabot for underrepresented students</h2>
-                        <p class="project-description">Designing digital health interventions to address the need for identity-based mental health treatments for marginalized student populations.</p>
-                        <div class="project-tags">
-                            <span class="tag">UX Design</span>
-                            <span class="tag">HCI Research</span>
-                            <span class="tag">Figma Prototyping</span>
-                        </div>
-                        <div class="project-buttons">
-                            <button class="project-btn primary"  onclick="window.open('./assets/Final Project_Paper.pdf')">Open Article</Article></button>
-                            <button class="project-btn secondary" onclick="location.href='https://www.figma.com/proto/Ra9zBek0WE3vbDS84nvrxU/SDH-Prototype?page-id=2%3A2&node-id=15-815&p=f&viewport=-988%2C640%2C0.11&t=nUhrFeF0cbc5SAUg-1&scaling=contain&content-scaling=fixed&starting-point-node-id=15%3A815'">View Prototype</button>
-                        </div>
-                    </div>
-                </div>
-
-                <!--CAT Vehicle Project-->
-                <div class="project-card">
-                    <div class="project-image-container">
-                        <img src="./assets/Pay_Attention_to_.Features.pptx.png" alt="CAT"/>
-                    </div>
-                    <div class="project-content">
-                        <h2 class="project-title">CAT Vehicle Lane Detection Research</h2>
-                        <p class="project-description">Advanced machine learning research focused on autonomous vehicle lane detection using computer vision and attention mechanisms.</p>
-                        <div class="project-tags">
-                            <span class="tag">Machine Learning</span>
-                            <span class="tag">Object Detecion</span>
-                            <span class="tag">Neural Network Research</span>
-                        </div>
-                        <div class="project-buttons">
-                            <button class="project-btn primary"  onclick="window.open('./assets/Pay_Attention_To_Features.pdf')">Open Article</Article></button>
-                            <button class="project-btn secondary" onclick="location.href='https://github.com/Tristand1220/Lane_detection'">GitHub</button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-    </section>
-    <section id="contact">
-        <p class="section_text_p1">Let's Connect!</p>
-        <h1 class="title">Get In Touch</h1>
-        <p class="subtitle">
-            Feel free to reach out for collaborations, opportunities, or just to chat about UX/UI design and front end development!
-        </p>
-        <div class="social-links">
-            <div class="social-link" onclick="window.open('https://www.linkedin.com/in/tristan-daniel-8b9b26253/', '_blank')" title="LinkedIn">
-                <img src="./assets/linkedin.png" alt="LinkedIn icon" class="icon contact-icon">
-            </div>
-            <div class="social-link" title="Email">
-                <img src="./assets/email.png" alt="email icon" class="icon contact-icon email-icon"/>
-                
-            </div>
-        </div>
-    </section>
-    <footer>
-        <nav>
-            <div class="nav-links-container">
-                <ul class="nav-links">
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#experience">Experience</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#contacts">Contacts</a></li>
+            <div class="footer-col">
+                <h2>Pages</h2>
+                <ul>
+                    <li><a href="index.html" aria-current="page">About</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="research.html">Research</a></li>
                 </ul>
             </div>
-        </nav>
-        <p>Copyright &#169;2026 Tristan Daniel. All Rights Reserved</p>
+        </div>
+
+        <p class="footer-copy">© Tristan Daniel 2026</p>
     </footer>
-    <script src="script.js"></script>
-    
+    <script src="script.js"></script> 
 </body>
 </html>

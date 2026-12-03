@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research · Tristan Daniel</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mediaqueries.css">
+</head>
+<body>
+    <nav class="site-nav" aria-label="Main">
+        <a href="index.html" class="logo">Tristan Daniel</a>
+
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">About</a></li>
+            <li><a href="experience.html" >Experience</a></li>
+            <li><a href="research.html" aria-current="page">Research</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="research" class="research">
+            <p class="section_text_p1">Academic</p>
+            <h1 class="title">Research</h1>
+
+            <div class="projects-list">
+                <!--Atlanta Food Network-->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="./assets/kumu.png" alt="Kumu"/>
+                    </div>
+                    <div class="project-content">
+                        <h2 class="project-title">Atlanta Food Systems Map</h2>
+                        <p class="project-description"> Social network map that depicts 785 organizations and 1275 connections across Atlanta’s food system, intended to serve as a public resource. The map shows who is connected and how they are connected, as well as key activity and interest areas for each organization, allowing for thematic exploration of networks.</p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">AI-Implementation</span>
+                            <span class="tag">Community-Engaged Research</span>
+                        </div>
+                        <div class="project-links">
+                            <a class="project-link" href='https://foodfutures.research.gatech.edu/atlanta-food-systems-network-map/' target="_blank" rel="noopener">Visit Website</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!--Ewve Got Nerve-->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="./assets/EweveGotNerve.png" alt="Sheep"/>
+                    </div>
+                    <div class="project-content">
+                        <h2 class="project-title">Ewe’ve Got Nerve: Electronic Headwear System for Sheep Group Behavior Dynamics.</h2>
+                        <p class="project-description">Ongoing Animal centered computing project centered on measuring individual sheep herding temperament by combining RaspberryPi microcontrollers and external sensors (IMUs and cameras) to create a wearable headpiece for sheep.</p>
+
+                        <div class="project-tags">  
+                            <span class="tag">RaspberryPi</span>
+                            <span class="tag">Embedded Systems Software Development</span>
+                            <span class="tag">Linux</span>
+                        </div>
+                        <div class="project-links">
+                            <a class="project-link" href='https://docs.google.com/presentation/d/1IHBitBC4gZdkELg9vJVXKdpVx6a5G0uDLk4thuDsa0Y/edit?usp=sharing' target="_blank" rel="noopener">View Presentation</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!--CAT Vehicle Project-->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="./assets/Pay_Attention_to_.Features.pptx.png" alt="CAT"/>
+                    </div>
+                    <div class="project-content">
+                        <h2 class="project-title">CAT Vehicle Lane Detection Research</h2>
+                        <p class="project-description">Advanced machine learning research focused on autonomous vehicle lane detection using computer vision and attention mechanisms.</p>
+                        <div class="project-tags">
+                            <span class="tag">Machine Learning</span>
+                            <span class="tag">Object Detecion</span>
+                            <span class="tag">Neural Network Research</span>
+                        </div>
+                        <div class="project-links">
+                            <a class="project-link"  onclick="window.open('./assets/Pay_Attention_To_Features.pdf')" target="_blank" rel="noopener">Open Article</a>
+                            <a class="project-link" href='https://github.com/Tristand1220/Lane_detection' target="_blank" rel="noopener">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
